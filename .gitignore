@@ -1,0 +1,8 @@
+# Local building studies, including model exports, viewers, and reference images.
+/proofs/
+
+# Generated tool output and local caches.
+/target/
+__pycache__/
+*.py[cod]
+.DS_Store

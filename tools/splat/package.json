@@ -1,0 +1,11 @@
+{
+  "name": "open-maps-splat-tools",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@playcanvas/splat-transform": "3.12.0"
+  }
+}
